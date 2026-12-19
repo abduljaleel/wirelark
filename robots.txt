@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://wirelark.gumloft.cc/sitemap.xml
