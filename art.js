@@ -1,0 +1,7 @@
+const colors=['#203be1','#ff6036','#84d3f0','#182c26','#ddd1f8','#fcbd36','#21222c','#ff7047','#b8ec86','#1d39dc','#faaccc','#153f48','#e4d7b6','#81ded2','#ffa376'];
+function paint(root=document){root.querySelectorAll('canvas[data-i]').forEach(c=>{let i=+c.dataset.i;let g=c.getContext('2d');new ResizeObserver(()=>{let w=c.width=1200,h=c.height=Math.round(1200*c.clientHeight/c.clientWidth)||600;g.fillStyle=colors[i];g.fillRect(0,0,w,h);g.translate(600,h/2);const ink=[0,3,6,9,11].includes(i)?'#fff8e6':'#142039';g.strokeStyle=g.fillStyle=ink;
+if(!i){for(let j=0;j<2;j++){g.save();g.translate(j?230:-230,0);for(let k=0;k<120;k++){g.rotate(Math.PI/60);g.fillStyle=k%10?ink:'#ff6744';g.fillRect(0,-267,k%10?2:9,k%10?23:53)}g.fillStyle=ink;g.font='bold 455px Arial';g.textAlign='center';g.fillText(j?'h':'8',0,154);g.restore()}g.fillStyle='#ff6744';g.beginPath();g.arc(0,0,26,0,7);g.fill()}
+else if(i%3===1){for(let k=0;k<40;k++){g.save();g.rotate(k*.041+i);g.lineWidth=4;g.strokeRect(-330+k*5,-330+k*5,660-k*10,660-k*10);g.restore()}}
+else if(i%3===2){for(let k=-38;k<39;k++){g.beginPath();for(let x=-610;x<620;x+=5)g.lineTo(x,k*9+104*Math.sin(x/135+k*.068+i)+60*Math.cos(x/78+k*.09));g.lineWidth=k%8?2:6;g.stroke()}}
+else{for(let x=-600;x<601;x+=24)for(let y=-300;y<301;y+=24){g.beginPath();g.arc(x,y,6+5.8*Math.sin(Math.hypot(x+i*15,y)/38+x/140),0,7);g.fill()}}
+}).observe(c)})}paint();
