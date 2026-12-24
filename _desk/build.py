@@ -38,11 +38,19 @@ def grid(rs):return '<div class=grid>'+''.join(map(tile,rs))+'</div>'
 lead=rows[0];pulse=f'''<div class=pulse><b>AI PULSE · {lead['date']}</b><a href="{url(lead)}">{e(lead['title'])} →</a></div>'''
 front=front.replace('</head>','<style>'+css+'</style>'+rss+'</head>').replace('</header>','</header>'+bar+pulse).replace('a.href=s.querySelector(\'a\').href;',"a.href='story-'+"+json.dumps(slugs)+"[i]+'.html';").replace('December 2026 edition','Selected stories').replace('Wirelark | Global AI News, Research and Policy','Wirelark — '+tag)
 if news:front=front.replace('<div id=collection>','<div class=pulse><b>LATEST EDITION</b> '+' · '.join(f'<a href="{url(r)}">{e(r["title"])}</a>' for r in sorted(news,key=lambda x:x['date'],reverse=True)[:3])+' · <a href="archive.html">All dispatches →</a></div><div id=collection>')
+editions=sorted({r['edition'] for r in news if r.get('edition')},reverse=True)
+if editions:
+ nav=' · '.join(f'<a href="edition-{d}.html">{datetime.date.fromisoformat(d):%d %b %Y}</a>' for d in editions[:7])
+ front=front.replace('<div id=collection>', '<div class=pulse><b>DAILY BRIEFINGS</b> '+nav+'</div><div id=collection>')
+ for d in editions:
+  batch=[r for r in news if r.get('edition')==d]
+  page('edition-'+d,f'AI briefing · {datetime.date.fromisoformat(d):%d %B %Y}', '<p>Melbourne edition including updates. Story dates follow the original sources.</p>'+grid(batch)+'<h2>More editions</h2>'+nav,batch[0]['title']+' — '+str(len(batch))+' stories from the Wirelark World Desk.',section='Daily briefing')
 P('index.html').write_text(front.replace('http://wirelark.gumloft.cc/',base))
 player='<button id=play>▶ Listen</button><button id=stop>■ Stop</button><span id=note role=status></span>'
 def citation(r):return f'''<a href="{e(r['source'])}">Source · {e(urlsplit(r['source']).hostname)} ↗</a>'''
 def slug(s):return re.sub('[^a-z0-9]+','-',s.lower()).strip('-')
 places={'United States':(-100,38),'France':(2,46),'Australia':(134,-25),'Singapore':(104,1),'South Korea':(128,36),'China':(103,34),'UK':(-4,55),'Africa':(20,4),'Europe':(24,56),'India':(79,20),'Japan':(140,46),'Brazil':(-50,-10),'Canada':(-111,57),'Germany':(11,51),'United Arab Emirates':(54,24),'Indonesia':(119,-5),'South Africa':(25,-30)}
+places.update({'Chile':(-71,-32),'Kenya':(37,0),'Austria':(15,48),'Vietnam':(106,17),'Nigeria':(8,10)})
 def groups(r):return r['place'].split(' & ')
 for r in rows:
  related=[a for a in rows if a!=r and (a['topic']==r['topic'] or a['company']==r['company'])][:3] or [a for a in rows if a!=r][:3]
