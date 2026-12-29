@@ -1,5 +1,93 @@
 [
   {
+    "edition": "2026-12-29",
+    "date": "2026-12-29",
+    "id": "2026-12-29-robbyant-series-a",
+    "place": "China",
+    "company": "Robbyant",
+    "topic": "Funding",
+    "title": "Robbyant raises 6 billion yuan for AI that controls robots",
+    "text": "Robbyant, a robotics company founded by Ant Group, says more than 20 investors backed its Series A round. It raised 6 billion yuan (US$840 million) and plans to spend most of the money developing AI models that control robots and putting them to commercial use.",
+    "source": "https://www.marketscreener.com/news/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-ce7959d8d98cf521"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-29",
+    "id": "2026-12-29-moore-threads-s6000",
+    "place": "China",
+    "company": "Moore Threads",
+    "topic": "Chips",
+    "title": "Moore Threads unveils its S6000 AI chip and a design for linking 100,000 GPUs",
+    "text": "Moore Threads unveiled its MTT S6000 processor and a server that houses 16 of the chips. Its liquid-cooled C256 system connects 256 GPUs. The company designed these systems to work together in clusters of up to 100,000 GPUs for AI training, but it has yet to demonstrate that scale commercially.",
+    "source": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap/"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-29",
+    "id": "2026-12-29-shanghai-ai-robot-targets",
+    "place": "China",
+    "company": "Shanghai Municipal Government",
+    "topic": "Policy",
+    "title": "Shanghai aims to put 20,000 AI robots to work by 2028",
+    "text": "Shanghai aims to deploy 20,000 robots in real-world settings and support more than 3,000 AI startups by 2028. The city wants its AI industry to grow to more than 850 billion yuan by then. That figure is an industry target, not a government spending commitment.",
+    "source": "https://global.chinadaily.com.cn/a/202612/29/WS6b337ccfe4b03ebf851a507e.html"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-29",
+    "id": "2026-12-29-nextdc-rejects-ackland-plan",
+    "place": "Australia",
+    "company": "NEXTDC",
+    "topic": "Infrastructure",
+    "title": "NEXTDC rejects rivals’ proposal for board seats and a narrower regional focus",
+    "text": "The board of Australian data centre operator NEXTDC unanimously rejected a proposal from Ackland, a joint venture of Goodman and Digital Realty. The plan would give both competitors’ chief executives seats on the board and refocus NEXTDC on Australia and New Zealand. NEXTDC already operates a facility in Kuala Lumpur and is developing one in Tokyo.",
+    "source": "https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03178963-2A1719091"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-29",
+    "id": "2026-12-29-pentagon-cxmt-delisting",
+    "place": "United States",
+    "company": "ChangXin Memory Technologies",
+    "topic": "Chips",
+    "title": "Pentagon drops memory chipmaker CXMT from its Chinese military companies list",
+    "text": "The US Defense Department removed ChangXin Memory Technologies from its Section 1260H list. It cited a court ruling in a separate case involving Hesai, which had not been given a chance to challenge its listing. The decision concerns the military companies list, not the wider US rules on chip exports.",
+    "source": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-28",
+    "id": "2026-12-28-singapore-megaspeed-charges-filed",
+    "place": "Singapore",
+    "company": "Megaspeed International",
+    "topic": "Chips",
+    "title": "Singapore charges Megaspeed over 576 servers containing Nvidia chips",
+    "text": "Singapore authorities have now brought the two charges they announced against Megaspeed International. They allege that Megaspeed conspired with Aperia International to transfer 576 servers illegally to Superphi. Police put the value of the servers at about US$162 million. The investigation continues.",
+    "source": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-28",
+    "id": "2026-12-28-china-ai-bill-first-reading",
+    "place": "China",
+    "company": "National People's Congress",
+    "topic": "Policy",
+    "title": "China’s national AI bill gets its first reading",
+    "text": "The Standing Committee of China’s National People’s Congress began reviewing an 81-article draft AI law. It proposes different levels of oversight for different categories of AI and calls for safety checks throughout the life of a system. The first reading starts legislative scrutiny; it does not put the rules into force.",
+    "source": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html"
+  },
+  {
+    "edition": "2026-12-29",
+    "date": "2026-12-27",
+    "id": "2026-12-27-us-chip-bill-without-signature",
+    "place": "United States",
+    "company": "White House",
+    "topic": "Trade",
+    "title": "Trump says he will let the AI chip export bill become law without signing it",
+    "text": "US President Donald Trump reversed his earlier pledge to sign a bill tightening export controls on advanced chips. He said he would neither sign nor veto the bill, allowing it to become law without his signature.",
+    "source": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+  },
+  {
     "edition": "2026-12-24",
     "date": "2026-12-24",
     "id": "megaspeed-charges",
