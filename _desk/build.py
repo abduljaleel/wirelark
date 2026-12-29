@@ -35,16 +35,54 @@ def url(r):return 'story-'+r['id']+'.html'
 def canvas(r):return f'<canvas aria-hidden=true class=art data-i="{r["i"]}"></canvas>'
 def tile(r):return f'''<a class=tile href="{url(r)}" data-topic="{e(r['topic'])}" data-date="{r['date']}" data-place="{e(r['place'])}" data-company="{e(r['company'])}">{canvas(r)}<small>{r['date']} · {e(r['place'])} / {e(r['topic'])}</small><span class=title>{e(r['title'])}</span></a>'''
 def grid(rs):return '<div class=grid>'+''.join(map(tile,rs))+'</div>'
-lead=rows[0];pulse=f'''<div class=pulse><b>AI PULSE · {lead['date']}</b><a href="{url(lead)}">{e(lead['title'])} →</a></div>'''
-front=front.replace('</head>','<style>'+css+'</style>'+rss+'</head>').replace('</header>','</header>'+bar+pulse).replace('a.href=s.querySelector(\'a\').href;',"a.href='story-'+"+json.dumps(slugs)+"[i]+'.html';").replace('December 2026 edition','Selected stories').replace('Wirelark | Global AI News, Research and Policy','Wirelark — '+tag)
-if news:front=front.replace('<div id=collection>','<div class=pulse><b>LATEST EDITION</b> '+' · '.join(f'<a href="{url(r)}">{e(r["title"])}</a>' for r in sorted(news,key=lambda x:x['date'],reverse=True)[:3])+' · <a href="archive.html">All dispatches →</a></div><div id=collection>')
+lead=rows[0]
+front=front.replace('</head>','<style>'+css+'</style>'+rss+'</head>').replace('</header>','</header>'+bar).replace('Wirelark | Global AI News, Research and Policy','Wirelark — '+tag)
 editions=sorted({r['edition'] for r in news if r.get('edition')},reverse=True)
 if editions:
  nav=' · '.join(f'<a href="edition-{d}.html">{datetime.date.fromisoformat(d):%d %b %Y}</a>' for d in editions[:7])
- front=front.replace('<div id=collection>', '<div class=pulse><b>DAILY BRIEFINGS</b> '+nav+'</div><div id=collection>')
  for d in editions:
   batch=[r for r in news if r.get('edition')==d]
   page('edition-'+d,f'AI briefing · {datetime.date.fromisoformat(d):%d %B %Y}', '<p>Melbourne edition including updates. Story dates follow the original sources.</p>'+grid(batch)+'<h2>More editions</h2>'+nav,batch[0]['title']+' — '+str(len(batch))+' stories from the Wirelark World Desk.',section='Daily briefing')
+# Match the edition page exactly: source dates may be earlier than the Melbourne issue.
+latest=[r for r in news if editions and r.get('edition')==editions[0]]
+archive=[next(r for r in rows if r['id']==key) for key in slugs]
+if not latest:
+ latest=sorted(news,key=lambda r:r['date'],reverse=True)[:9] or archive[:3]
+ archive=[r for r in archive if r not in latest]
+regions={
+ 'Asia':'China|Singapore|India|Japan|South Korea|Indonesia|Vietnam|United Arab Emirates',
+ 'North America':'United States|Canada', 'Latin America':'Brazil|Chile',
+ 'Europe':'UK|France|Germany|Austria|Europe', 'Australia':'Australia',
+ 'Africa':'Africa|Kenya|Nigeria|South Africa'}
+by_place={p:k for k,v in regions.items() for p in v.split('|')}
+def areas(r):return [by_place.get(p,p if p!='Research' else 'Global') for p in r['place'].split(' & ')]
+def card(r,new=False,hero=False):
+ h='h1' if hero else 'h2'
+ stamp=datetime.date.fromisoformat(r['date']).strftime('%d %b %Y') if len(r['date'])==10 else r['date']
+ text=r['text'].splitlines()[0]
+ if new and not hero:
+  # Brief teasers keep the two side stories compact.
+  text=re.split(r'(?<=[.!?]) +(?=[A-Z])',text,maxsplit=1)[0]
+ attrs=' data-latest' if new else ''
+ return (f'<article{attrs} data-art="{r["i"]}" data-regions="{e("|".join(areas(r)))}" data-company="{e(r["company"])}" data-source="{e(r["source"])}">'
+         f'<b>{e(r["topic"])}</b> <small>/ {e(r["place"])} · {e(stamp)}</small>'
+         f'<{h}><a href="{url(r)}">{e(r["title"])}</a></{h}><p>{e(text)}</p>'
+         f'<a href="{url(r)}" aria-label="Read: {e(r["title"])}">Read story →</a></article>')
+visible=latest+archive
+topics=list(dict.fromkeys(r['topic'] for r in visible))
+choices=sorted({k for r in visible for k in areas(r)})
+front=front.replace('<!-- topics -->',''.join(f'<button>{e(k)}</button>' for k in topics)).replace('<!-- regions -->',''.join(f'<option>{e(k)}</option>' for k in choices))
+label='Selected stories';briefings=''
+if editions:
+ label=f'<a href="edition-{editions[0]}.html">Latest edition · {datetime.date.fromisoformat(editions[0]):%d %b %Y} ↗</a>'
+ briefings='<div class=pulse><b>Daily briefings</b>'+nav+'</div>'
+front=front.replace('<!-- edition -->',label)
+collection='<div id=collection><main id=desk>'+''.join(card(r,True,i==0) for i,r in enumerate(latest[:3]))+'</main>'
+if len(latest)>3:
+ collection+='<section id=more aria-label="More from this edition">'+''.join(card(r,True) for r in latest[3:])+'</section>'
+collection+=briefings+'<div class=bar><strong>From the archive</strong><a href="archive.html">All stories →</a></div><section id=library>'+''.join(map(card,archive))+'</section></div>'
+front=front[:front.index('<div id=collection>')]+collection+front[front.index('<p hidden id=empty>'):]
+assert front.count('<article data-latest ')==len(latest) and all(f'href="{url(r)}"' in collection for r in latest)
 P('index.html').write_text(front.replace('http://wirelark.gumloft.cc/',base))
 player='<button id=play>▶ Listen</button><button id=stop>■ Stop</button><span id=note role=status></span>'
 def citation(r):return f'''<a href="{e(r['source'])}">Source · {e(urlsplit(r['source']).hostname)} ↗</a>'''
