@@ -713,5 +713,203 @@
     "date": "2026-12-30",
     "source": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
     "text": "South Korea plans to launch a company with private investors in July 2027 to build AI models that can compete with those of OpenAI and Anthropic. The government will put in about 4.6 trillion won. Private partners must at least match that sum by 2030 and will own more than 70% of the company. Bidders must explain how they would secure 10,000 Nvidia Vera Rubin chips for training."
+  },
+  {
+    "id": "2026-12-31-tesla-anthropic-agreement",
+    "edition": "2026-12-31",
+    "title": "Tesla signed a long-term deal to use Anthropic’s AI, Musk says",
+    "topic": "Deals",
+    "company": "Tesla",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541",
+    "text": "Elon Musk says a dispute over data led him to suspend access to Anthropic’s models at Tesla and SpaceX. He said he restored access within days and disclosed that Tesla had signed a long-term agreement to use Anthropic’s technology. Musk argued that using a provider’s AI should not give it ownership of a customer’s data."
+  },
+  {
+    "id": "2026-12-30-eu-five-computing-bids",
+    "edition": "2026-12-31",
+    "title": "Italy stays in the running as the EU receives five AI computing bids",
+    "topic": "Infrastructure",
+    "company": "European Commission",
+    "place": "Europe",
+    "date": "2026-12-30",
+    "source": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+    "text": "The European Commission confirmed it received five proposals from industry groups in Germany, Italy, Portugal and Spain. The confirmation settles whether an Italian bid made the deadline. The EU wants to attract more than €30 billion to build seven large computing centres for AI."
+  },
+  {
+    "id": "2026-12-30-korea-gpu-allocation",
+    "edition": "2026-12-31",
+    "title": "South Korea plans to make 33,000 GPUs available to companies in 2027",
+    "topic": "Chips",
+    "company": "South Korean Government",
+    "place": "South Korea",
+    "date": "2026-12-30",
+    "source": "https://en.yna.co.kr/view/AEN20261230004900320",
+    "text": "South Korea’s science ministry plans to offer local firms about 3.7 times as many graphics processors as it allocated in 2026. Startups and small and medium-sized businesses will pay about 38% less to use them. The programme will also open to mid-sized companies."
+  },
+  {
+    "id": "2026-12-31-screen-composers-training-rights",
+    "edition": "2026-12-31",
+    "title": "Australian composers challenge an opt-out plan for AI training",
+    "topic": "Copyright",
+    "company": "Australian Guild of Screen Composers",
+    "place": "Australia",
+    "date": "2026-12-31",
+    "source": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+    "text": "The Australian Guild of Screen Composers urged Attorney-General Michelle Rowland not to rush copyright changes. It objects to Anthropic’s proposal to let creators opt out of training. Composers say they cannot list every site where a film or show containing their music appears. The proposal is not law."
+  },
+  {
+    "id": "2026-12-30-qwen-audio-4",
+    "edition": "2026-12-31",
+    "title": "Alibaba releases three voice models trained partly on its own chips",
+    "topic": "Models",
+    "company": "Alibaba",
+    "place": "China",
+    "date": "2026-12-30",
+    "source": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips",
+    "text": "Alibaba’s Qwen-Audio-4 models handle live conversations, speech synthesis and transcription. The live model can listen while talking, so a user can change or cancel a coding request by voice. Alibaba used its T-Head division’s Zhenwu chips for part of the final training process."
+  },
+  {
+    "id": "2026-12-30-meta-reinstatement-ruling",
+    "edition": "2026-12-31",
+    "title": "US judge declines to reinstate 25 Meta workers in AI layoff case",
+    "topic": "Law",
+    "company": "Meta",
+    "place": "United States",
+    "date": "2026-12-30",
+    "source": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
+    "text": "Workers say AI measures of productivity disadvantaged people who took leave or had disabilities. A federal judge found too little evidence at this stage that Meta singled them out for taking leave. Meta says people made the decisions. The ruling concerns temporary relief, not the final outcome of the lawsuit."
+  },
+  {
+    "id": "2026-12-30-huawei-computing-priorities",
+    "edition": "2026-12-31",
+    "title": "Huawei puts AI computing ahead of noncore businesses for 2027",
+    "topic": "Infrastructure",
+    "company": "Huawei",
+    "place": "China",
+    "date": "2026-12-30",
+    "source": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+    "text": "Huawei rotating chairman Eric Xu said the company would concentrate resources on building AI computing facilities and tackling supply shortages. In his annual letter, Xu said Huawei was prepared to shrink or leave some other lines of business to keep that work funded."
+  },
+  {
+    "id": "2026-12-30-baai-real-physical-tests",
+    "edition": "2026-12-31",
+    "title": "Robot AI struggles with unfamiliar tasks in a study of 59 models",
+    "topic": "Research",
+    "company": "Beijing Academy of Artificial Intelligence",
+    "place": "China",
+    "date": "2026-12-30",
+    "source": "https://arxiv.org/abs/2612.46224",
+    "text": "Researchers introduced four tests covering prediction, reasoning and robot control in simulations and on real hardware. Across the 59 models they studied, the team found that performance often fell on unfamiliar tasks. Most models struggled to follow safety constraints consistently in the risk scenarios tested. The work is a preprint."
+  },
+  {
+    "id": "2026-12-30-uk-nostalgia-networks",
+    "edition": "2026-12-31",
+    "title": "Researchers trace how AI nostalgia videos reach political audiences in Britain",
+    "topic": "Security",
+    "company": "Valent",
+    "place": "UK",
+    "date": "2026-12-30",
+    "source": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+    "text": "The Guardian traced how accounts posting nationalist messages shared apparently apolitical, AI-generated scenes of mid-century Britain. Research firm Valent identified 15 networks spreading disinformation to UK audiences. Its researchers found signs that people still ran much of the activity by hand."
+  },
+  {
+    "id": "2026-12-30-portugal-solo-sines-bid",
+    "edition": "2026-12-31",
+    "title": "Portugal submits a separate bid for an AI computing centre in Sines",
+    "topic": "Infrastructure",
+    "company": "Portuguese Government",
+    "place": "Portugal",
+    "date": "2026-12-30",
+    "source": "https://www.portugalresident.com/portugal-proceeds-alone-with-bid-for-european-ai-gigafactory",
+    "text": "Portugal filed its own proposal for a large AI computing centre instead of pursuing a joint plan with Spain. The Portuguese bid centres on Sines, while a Spanish consortium is seeking a site in Catalonia. European authorities will assess the two proposals separately."
+  },
+  {
+    "id": "2026-12-30-india-official-documents",
+    "edition": "2026-12-31",
+    "title": "India names six AI developers whose models can run on government networks",
+    "topic": "Policy",
+    "company": "Indian Government",
+    "place": "India",
+    "date": "2026-12-30",
+    "source": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
+    "text": "India’s technology ministry told Parliament that departments can run Indian models on their own servers to draft, summarise and translate documents. It said officials must keep sensitive material off unapproved external services. Parliament is also testing transcription and translation through Sansad Bhashini."
+  },
+  {
+    "id": "2026-12-30-rbi-ai-borrowing",
+    "edition": "2026-12-31",
+    "title": "India’s central bank warns of risks from debt-funded AI expansion",
+    "topic": "Finance",
+    "company": "Reserve Bank of India",
+    "place": "India",
+    "date": "2026-12-30",
+    "source": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+    "text": "The Reserve Bank of India says cash from operations is falling short of what technology companies need to build AI infrastructure. Its financial stability report singles out long-term borrowing and financing kept off balance sheets. It warns that delays in earning a return could trigger a sell-off in debt and share markets."
+  },
+  {
+    "id": "2026-12-30-indonesia-chip-use",
+    "edition": "2026-12-31",
+    "title": "Indonesia denies re-exporting Nvidia chips and prepares data centre rules",
+    "topic": "Trade",
+    "company": "Indonesian Government",
+    "place": "Indonesia",
+    "date": "2026-12-30",
+    "source": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/",
+    "text": "Responding to US concerns that chips could be routed through Indonesia, chief economic minister Airlangga Hartarto said data centres in the country use Nvidia processors locally rather than reselling them abroad. He said Indonesia was drafting rules for the use of high-performance computing equipment."
+  },
+  {
+    "id": "2026-12-30-abu-dhabi-humagrid",
+    "edition": "2026-12-31",
+    "title": "Humagrid and Serdal plan five AI data centres in Abu Dhabi",
+    "topic": "Infrastructure",
+    "company": "Humagrid",
+    "place": "United Arab Emirates",
+    "date": "2026-12-30",
+    "source": "https://news.cision.com/house-of-k/r/humagrid-secures-financing-for-50--mw-of-ai-infrastructure-and-advanced-manufacturing-in-abu-dhabi-w,c4442055",
+    "text": "Humagrid says it has secured financing for a project with Serdal Holding. The partners plan five data centres with a combined initial capacity of at least 50 megawatts. A second joint venture will make modular equipment for AI facilities in Abu Dhabi."
+  },
+  {
+    "id": "2026-12-30-abu-dhabi-hospital-routing",
+    "edition": "2026-12-31",
+    "title": "Abu Dhabi uses AI to help ambulances choose hospitals",
+    "topic": "Health",
+    "company": "Department of Health Abu Dhabi",
+    "place": "United Arab Emirates",
+    "date": "2026-12-30",
+    "source": "https://www.wam.ae/en/article/c40ghfq-abu-dhabi-enhances-proactive-medical-emergency",
+    "text": "Abu Dhabi’s emergency command centre uses AI to match patients to hospitals based on specialist care, distance and available beds. The health department is also developing tools to forecast pressure on hospitals so teams can plan where to send patients and staff."
+  },
+  {
+    "id": "2026-12-30-kenya-weather-advisories",
+    "edition": "2026-12-31",
+    "title": "How Kenyan farmers get AI weather forecasts without a smartphone",
+    "topic": "Research",
+    "company": "Crane AI Labs",
+    "place": "Kenya",
+    "date": "2026-12-30",
+    "source": "https://www.orfonline.org/expert-speak/global-ai-impact-commons-stories-crane-ai-labs",
+    "text": "A new case study describes how Crane AI Labs turns Google DeepMind forecasts into text messages in English or Kiswahili. The service began at four Hello Tractor hubs in August 2026. A person reviews each message before it goes out. The forecasts cover areas about 28 kilometres across, not individual farms."
+  },
+  {
+    "id": "2026-12-29-kauel-series-b",
+    "edition": "2026-12-31",
+    "title": "Chile’s Kauel raises US$28 million for pipeline monitoring expansion",
+    "topic": "Funding",
+    "company": "Kauel",
+    "place": "Chile",
+    "date": "2026-12-29",
+    "source": "https://dealroom.co/news/185205-chile-s-kauel-raises-28m-series-b-to-chase-texas-pipeline-contracts",
+    "text": "A4X4 Investment Fund led a Series B round that valued the Chilean company at US$350 million, according to chief executive Edmundo Casas. Kauel builds software that analyses images and sensor readings to detect problems such as pipeline corrosion and methane leaks. Its main expansion target is Texas."
+  },
+  {
+    "id": "2026-12-30-llada-air-preview",
+    "edition": "2026-12-31",
+    "title": "Ant’s inclusionAI releases an open model that drafts and checks its own answers",
+    "topic": "Models",
+    "company": "Ant Group",
+    "place": "China",
+    "date": "2026-12-30",
+    "source": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "text": "LLaDA3.0-Air-Preview accepts images and text. Rather than generating each piece of an answer in sequence, it drafts several pieces at once and checks them in a single pass. This avoids running a separate model to make the draft. The team released the weights under the MIT licence."
   }
 ]
