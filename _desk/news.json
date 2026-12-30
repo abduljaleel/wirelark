@@ -680,5 +680,16 @@
     "title": "Moonshot opens its Kimi K3.2 Flash API to developers",
     "text": "Moonshot has opened paid access for developers following the model’s launch on 22 December. It charges US$0.30 per million input tokens and US$1.20 per million output tokens. Reusing cached input costs 98% less than submitting the same text again.",
     "source": "https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens"
+  },
+  {
+    "id": "2026-12-30-thailand-chip-deliveries",
+    "edition": "2026-12-30",
+    "title": "Thailand plans US talks after chipmakers halt deliveries",
+    "topic": "Trade",
+    "company": "Thai Government",
+    "place": "Thailand",
+    "date": "2026-12-30",
+    "source": "https://www.nationthailand.com/news/general/40075222",
+    "text": "Chipmakers have stopped filling Thai orders for advanced processors, according to Danucha Pichayanan, secretary to Thailand’s data centre policy committee. He said the delays were already affecting plans to invest in AI and data centres. Thai officials are considering using trade talks with Washington to explain how they would prevent US chips from reaching China through Thailand."
   }
 ]
