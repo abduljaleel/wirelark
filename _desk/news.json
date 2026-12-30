@@ -691,5 +691,27 @@
     "date": "2026-12-30",
     "source": "https://www.nationthailand.com/news/general/40075222",
     "text": "Chipmakers have stopped filling Thai orders for advanced processors, according to Danucha Pichayanan, secretary to Thailand’s data centre policy committee. He said the delays were already affecting plans to invest in AI and data centres. Thai officials are considering using trade talks with Washington to explain how they would prevent US chips from reaching China through Thailand."
+  },
+  {
+    "id": "2026-12-30-xiaomi-robotics-2",
+    "edition": "2026-12-30",
+    "title": "Xiaomi says two robots folded 3,294 boxes in a 20-hour factory test",
+    "topic": "Robotics",
+    "company": "Xiaomi",
+    "place": "China",
+    "date": "2026-12-30",
+    "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "text": "Xiaomi introduced Xiaomi-Robotics-2, the AI model behind a 20-hour trial at its electric car factory. Xiaomi says two robots folded 3,294 boxes between them, adjusting their movements when boxes arrived out of line. In a separate test, Xiaomi gave the model 48 different tasks to try twice each without extra training. It reported a 54.2% success rate across those 96 attempts."
+  },
+  {
+    "id": "2026-12-30-korea-frontier-ai-venture",
+    "edition": "2026-12-30",
+    "title": "South Korea approves AI venture plan with at least 9 trillion won in public and private funding",
+    "topic": "Investment",
+    "company": "South Korean Government",
+    "place": "South Korea",
+    "date": "2026-12-30",
+    "source": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+    "text": "South Korea plans to launch a company with private investors in July 2027 to build AI models that can compete with those of OpenAI and Anthropic. The government will put in about 4.6 trillion won. Private partners must at least match that sum by 2030 and will own more than 70% of the company. Bidders must explain how they would secure 10,000 Nvidia Vera Rubin chips for training."
   }
 ]
