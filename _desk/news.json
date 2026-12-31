@@ -922,5 +922,16 @@
     "date": "2026-12-31",
     "source": "https://today.rtl.lu/news/world/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen-1520103921",
     "text": "Anthropic chief executive Dario Amodei said AI companies should invest more in security even if that slows work on new models. He confirmed that attackers failed to break into Anthropic’s systems. It remains unclear whether the same attackers stole code from two of Google’s Gemini models."
+  },
+  {
+    "id": "2026-12-31-china-chip-machine-repairs",
+    "edition": "2026-12-31",
+    "title": "SMIC contractor salvages scarce parts from used chipmaking machines",
+    "topic": "Chips",
+    "company": "SMIC",
+    "place": "China",
+    "date": "2026-12-31",
+    "source": "https://www.straitstimes.com/asia/east-asia/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show",
+    "text": "Jiangsu Domo, which services equipment for Chinese chipmaker SMIC, dismantles second-hand machines to recover hard-to-find parts, Reuters found in a review of more than 50 records. At SMIC’s Beijing subsidiary, appraisers put the cost of replacing one Dutch ASML machine at 821 million yuan in August 2025, nearly 60% above its original cost in 2021. A pending US bill would restrict servicing of some machines used to make advanced chips, including models that can produce Huawei’s Ascend AI processors."
   }
 ]
