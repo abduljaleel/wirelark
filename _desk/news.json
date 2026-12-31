@@ -911,5 +911,16 @@
     "date": "2026-12-30",
     "source": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
     "text": "LLaDA3.0-Air-Preview accepts images and text. Rather than generating each piece of an answer in sequence, it drafts several pieces at once and checks them in a single pass. This avoids running a separate model to make the draft. The team released the weights under the MIT licence."
+  },
+  {
+    "id": "2026-12-31-anthropic-security",
+    "edition": "2026-12-31",
+    "title": "Anthropic confirms it blocked a cyberattack and urges AI labs to spend more on security",
+    "topic": "Security",
+    "company": "Anthropic",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://today.rtl.lu/news/world/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen-1520103921",
+    "text": "Anthropic chief executive Dario Amodei said AI companies should invest more in security even if that slows work on new models. He confirmed that attackers failed to break into Anthropic’s systems. It remains unclear whether the same attackers stole code from two of Google’s Gemini models."
   }
 ]
