@@ -50,10 +50,10 @@ if not latest:
  latest=sorted(news,key=lambda r:r['date'],reverse=True)[:9] or archive[:3]
  archive=[r for r in archive if r not in latest]
 regions={
- 'Asia':'China|Taiwan|Singapore|India|Japan|South Korea|Indonesia|Thailand|Vietnam|United Arab Emirates',
+ 'Asia':'China|Taiwan|Singapore|India|Japan|South Korea|Indonesia|Thailand|Vietnam|United Arab Emirates|Malaysia|Israel',
  'North America':'United States|Canada', 'Latin America':'Brazil|Chile',
  'Europe':'UK|France|Germany|Austria|Portugal|Netherlands|Europe', 'Australia':'Australia',
- 'Africa':'Africa|Kenya|Nigeria|South Africa'}
+ 'Africa':'Africa|Kenya|Nigeria|South Africa|Egypt'}
 by_place={p:k for k,v in regions.items() for p in v.split('|')}
 def areas(r):return [by_place.get(p,p if p!='Research' else 'Global') for p in r['place'].split(' & ')]
 def card(r,new=False,hero=False):
@@ -88,7 +88,7 @@ player='<button id=play>▶ Listen</button><button id=stop>■ Stop</button><spa
 def citation(r):return f'''<a href="{e(r['source'])}">Source · {e(urlsplit(r['source']).hostname)} ↗</a>'''
 def slug(s):return re.sub('[^a-z0-9]+','-',s.lower()).strip('-')
 places={'United States':(-100,38),'France':(2,46),'Australia':(134,-25),'Singapore':(104,1),'South Korea':(128,36),'China':(103,34),'UK':(-4,55),'Africa':(20,4),'Europe':(24,56),'India':(79,20),'Japan':(140,46),'Brazil':(-50,-10),'Canada':(-111,57),'Germany':(11,51),'United Arab Emirates':(54,24),'Indonesia':(119,-5),'South Africa':(25,-30)}
-places.update({'Taiwan':(121,24),'Chile':(-71,-32),'Kenya':(37,0),'Austria':(15,48),'Vietnam':(106,17),'Nigeria':(8,10),'Thailand':(100.5,13.75),'Portugal':(-8,39.5),'Netherlands':(5.3,52.1)})
+places.update({'Taiwan':(121,24),'Chile':(-71,-32),'Kenya':(37,0),'Austria':(15,48),'Vietnam':(106,17),'Nigeria':(8,10),'Thailand':(100.5,13.75),'Portugal':(-8,39.5),'Netherlands':(5.3,52.1),'Malaysia':(102,4),'Israel':(35,31.5),'Egypt':(30,26)})
 def groups(r):return r['place'].split(' & ')
 for r in rows:
  related=[a for a in rows if a!=r and (a['topic']==r['topic'] or a['company']==r['company'])][:3] or [a for a in rows if a!=r][:3]

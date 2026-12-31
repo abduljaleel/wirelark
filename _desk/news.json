@@ -944,5 +944,203 @@
     "date": "2026-12-31",
     "source": "https://www.reuters.com/legal/litigation/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-2026-12-31/",
     "text": "ASN Bank has temporarily stopped new customers from opening accounts or buying insurance, both online and at branches. The Dutch National Cyber Security Centre warned that attackers were using AI to try to bypass checks on new account applications. ASN said the pause was a precaution and existing customers could still use all services."
+  },
+  {
+    "id": "2026-12-31-xcel-data-centre-power",
+    "edition": "2027-01-01",
+    "title": "Xcel plans US$8 billion in new power capacity for one AI data centre",
+    "topic": "Infrastructure",
+    "company": "Xcel Energy",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+    "text": "Xcel Energy signed a 20-year electricity contract with a cloud company it did not name. The utility expects to supply 3,000 megawatts from its own new generators and buy another 1,400 megawatts from other producers. It plans to seek regulatory approval in 2027."
+  },
+  {
+    "id": "2026-12-31-european-bank-restrictions",
+    "edition": "2027-01-01",
+    "title": "Online banking restrictions across Europe disrupt Dutch benefit payments",
+    "topic": "Security",
+    "company": "BNG Bank",
+    "place": "Europe",
+    "date": "2026-12-31",
+    "source": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "text": "The Record counted at least 18 banks in six countries that limited online services over two weeks. In the Netherlands, disruption at BNG Bank prevented some councils from paying allowances on time. Some banks reported breaches and others took precautions. Authorities have not established a common cause or attributed all the disruptions to AI."
+  },
+  {
+    "id": "2026-12-31-indiaai-model-funding",
+    "edition": "2027-01-01",
+    "title": "India reports ₹2,307.64 crore approved for homegrown AI models",
+    "topic": "Funding",
+    "company": "IndiaAI",
+    "place": "India",
+    "date": "2026-12-31",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357696",
+    "text": "India’s technology ministry says the IndiaAI programme is supporting 20 startups building domestic foundation models, including ones that work in several languages. The figure reported to Parliament is the total approved for model development, not a new round of grants."
+  },
+  {
+    "id": "2026-12-31-river-base-weights",
+    "edition": "2027-01-01",
+    "title": "River AI releases the weights of a model with 2.66 trillion parameters",
+    "topic": "Models",
+    "company": "River AI",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://river.ai/river-1-base",
+    "text": "Developers can download River-1-Base and adapt it for their own applications. River says the model uses about 52.8 billion of its parameters for each token it processes and can work with up to a million tokens at a time."
+  },
+  {
+    "id": "2026-12-31-chile-judicial-ai-rules",
+    "edition": "2027-01-01",
+    "title": "Chile bars AI from deciding court cases",
+    "topic": "Law",
+    "company": "Supreme Court of Chile",
+    "place": "Chile",
+    "date": "2026-12-31",
+    "source": "https://ceadigilaw.org/en/blog/chile-supreme-court-sets-rules-for-ai-use-in-the-judiciary/",
+    "text": "Chile’s Supreme Court says judges must examine the evidence, apply the law and reach decisions themselves. The rules, announced on 30 December, also bar emotion analysis and require approval for individual uses of AI in the courts."
+  },
+  {
+    "id": "2026-12-31-faa-air-space-intelligence",
+    "edition": "2027-01-01",
+    "title": "US aviation agency secures an option to invest in Air Space Intelligence",
+    "topic": "Deals",
+    "company": "Federal Aviation Administration",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+    "text": "The Federal Aviation Administration negotiated priority access to technology from the company behind SMART, a tool that helps anticipate air traffic congestion. The agency also obtained a warrant at no upfront cost. It has no obligation to buy shares."
+  },
+  {
+    "id": "2026-12-31-apple-openai-document-dispute",
+    "edition": "2027-01-01",
+    "title": "Apple opposes giving OpenAI more time to produce documents",
+    "topic": "Law",
+    "company": "Apple",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+    "text": "OpenAI and its co-defendants asked a federal judge to clarify which files they must provide in Apple’s trade secrets case and extend the 4 January 2027 deadline. Apple argues the request would reopen a dispute the judge has already settled. The filings concern access to evidence, not the merits of the case."
+  },
+  {
+    "id": "2026-12-31-manifold-robotics-funding",
+    "edition": "2027-01-01",
+    "title": "Manifold AI raises more than 300 million yuan for robotics models",
+    "topic": "Funding",
+    "company": "Manifold AI",
+    "place": "China",
+    "date": "2026-12-31",
+    "source": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/",
+    "text": "Three Beijing investment funds joined existing investors in Manifold AI’s Series A1 round. The company develops models that help robots predict what will happen when they act in the physical world. It plans to use the money to train larger models."
+  },
+  {
+    "id": "2026-12-31-headnote-ai-agent-safety",
+    "edition": "2027-01-01",
+    "title": "Researchers test how to keep AI agents from repeating blocked actions",
+    "topic": "Research",
+    "company": "Tsinghua University",
+    "place": "China",
+    "date": "2026-12-31",
+    "source": "https://arxiv.org/abs/2612.47713",
+    "text": "Researchers from Tsinghua University and StepFun tested a safeguard that tracks the outcome of an action rather than just the command an AI agent uses. In one RedCode test, they report that the share of successful attacks fell from 49.7% to 7.8%. The results are from a preprint, not a test on live systems."
+  },
+  {
+    "id": "2027-01-01-nsw-data-centre-sites",
+    "edition": "2027-01-01",
+    "title": "NSW One Nation opposes data centres near homes and on prime farmland",
+    "topic": "Policy",
+    "company": "One Nation",
+    "place": "Australia",
+    "date": "2027-01-01",
+    "source": "https://www.smh.com.au/politics/nsw/one-nation-takes-on-the-ai-boom-in-bid-to-win-over-nsw-voters-20270101-p61pdr.html",
+    "text": "New South Wales party leader Mike Newman cited opposition to a proposed facility in Kurri Kurri and concerns about water use and electricity prices. He outlined the position ahead of the March state election. It is not a change to planning law."
+  },
+  {
+    "id": "2026-12-31-japan-data-centre-grid",
+    "edition": "2027-01-01",
+    "title": "SoftBank warns of waits of up to a decade for data centre power in Japan",
+    "topic": "Infrastructure",
+    "company": "SoftBank",
+    "place": "Japan",
+    "date": "2026-12-31",
+    "source": "https://en.asiatoday.co.kr/view.php?key=20261231001359237",
+    "text": "SoftBank executive Kuniko Asanuma says securing electricity for a new site can take five to ten years. Japan’s grid coordinator estimates that new and expanded data centres could add 3.28 gigawatts to peak demand in 2030. The government is looking at directing projects to areas with spare capacity."
+  },
+  {
+    "id": "2026-12-31-korea-gpu-applications",
+    "edition": "2027-01-01",
+    "title": "South Korea opens applications for access to 3,072 Nvidia processors",
+    "topic": "Chips",
+    "company": "Ministry of Science and ICT",
+    "place": "South Korea",
+    "date": "2026-12-31",
+    "source": "https://en.fnnews.com/news/202612311613234930",
+    "text": "Businesses, universities and research institutes can now apply for computing time through 31 January 2027. South Korea has set aside 744 B300 chips for projects lasting up to a year. The remaining 2,328 chips will serve projects of up to three months."
+  },
+  {
+    "id": "2026-12-31-singapore-cyber-incidents",
+    "edition": "2027-01-01",
+    "title": "Singapore reports more cyber incidents in December than in the previous four months combined",
+    "topic": "Security",
+    "company": "Singapore Government",
+    "place": "Singapore",
+    "date": "2026-12-31",
+    "source": "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+    "text": "Prime Minister Lawrence Wong said AI has helped attackers find software flaws faster. Singapore is working with companies to fix weaknesses and protect critical infrastructure. Wong also said his government would keep talking to Washington about trade pressures, including tighter US controls on advanced chips."
+  },
+  {
+    "id": "2026-12-31-malaysia-bank-agents",
+    "edition": "2027-01-01",
+    "title": "Malaysia warns customers not to give AI agents control of bank accounts",
+    "topic": "Safety",
+    "company": "Bank Negara Malaysia",
+    "place": "Malaysia",
+    "date": "2026-12-31",
+    "source": "https://www.malaymail.com/news/malaysia/2026/12/31/dont-let-ai-agents-access-your-bank-accounts-bank-negara-warns-malaysians/249067",
+    "text": "Bank Negara Malaysia advised the public to keep automated assistants out of bank accounts and avoid using AI tools to verify banking information. The central bank issued the advice as part of a broader warning about online financial security."
+  },
+  {
+    "id": "2026-12-31-israel-cyber-incident-reports",
+    "edition": "2027-01-01",
+    "title": "Israel records a 46% rise in reports of cyber incidents",
+    "topic": "Security",
+    "company": "Israel National Cyber Directorate",
+    "place": "Israel",
+    "date": "2026-12-31",
+    "source": "https://www.calcalistech.com/ctechnews/article/byftd14g7e",
+    "text": "Israel’s National Cyber Directorate received 38,600 reports in 2026. It urged organisations to speed up encryption upgrades after a US security warning. The figures cover all reported incidents, not just attacks involving AI."
+  },
+  {
+    "id": "2026-12-31-haseen-answer-review",
+    "edition": "2027-01-01",
+    "title": "Egypt’s Haseen pauses new questions for scholars to review AI answers",
+    "topic": "Safety",
+    "company": "Dar al-Ifta",
+    "place": "Egypt",
+    "date": "2026-12-31",
+    "source": "https://arabhardware.net/en/news/haseen-ai-fatwa-questions-paused",
+    "text": "Dar al-Ifta says its service for questions about Islamic law received more than 63,000 enquiries in its first 48 hours. Scholars and other specialists will check the answers before the service fully reopens. The institution has not announced a reopening date."
+  },
+  {
+    "id": "2026-12-31-uk-encryption-priorities",
+    "edition": "2027-01-01",
+    "title": "UK keeps its 2031 target for priority encryption upgrades after US warning",
+    "topic": "Security",
+    "company": "National Cyber Security Centre",
+    "place": "UK & United States",
+    "date": "2026-12-31",
+    "source": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261231-930-222220/",
+    "text": "Following a US alert about research by AI labs, Britain’s National Cyber Security Centre urged organisations that operate critical systems or hold sensitive data to prioritise the transition to post-quantum encryption. It kept 1 January 2031 as the target for the most urgent work."
+  },
+  {
+    "id": "2026-12-31-agnes-pro-release",
+    "edition": "2027-01-01",
+    "title": "Agnes AI releases a model that reads text, images and video frames",
+    "topic": "Models",
+    "company": "Agnes AI",
+    "place": "Singapore",
+    "date": "2026-12-31",
+    "source": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+    "text": "Agnes 3.1 Pro is available to download with its model weights and software for processing visual inputs. It produces text, can call external tools and lets users vary how much effort it spends reasoning. The developer lists a context limit of one million tokens."
   }
 ]
