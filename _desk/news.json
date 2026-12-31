@@ -933,5 +933,16 @@
     "date": "2026-12-31",
     "source": "https://www.straitstimes.com/asia/east-asia/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show",
     "text": "Jiangsu Domo, which services equipment for Chinese chipmaker SMIC, dismantles second-hand machines to recover hard-to-find parts, Reuters found in a review of more than 50 records. At SMIC’s Beijing subsidiary, appraisers put the cost of replacing one Dutch ASML machine at 821 million yuan in August 2025, nearly 60% above its original cost in 2021. A pending US bill would restrict servicing of some machines used to make advanced chips, including models that can produce Huawei’s Ascend AI processors."
+  },
+  {
+    "id": "2026-12-31-asn-bank-account-pause",
+    "edition": "2026-12-31",
+    "title": "ASN Bank pauses new accounts after Dutch warning on AI-assisted attacks",
+    "topic": "Security",
+    "company": "ASN Bank",
+    "place": "Netherlands",
+    "date": "2026-12-31",
+    "source": "https://www.reuters.com/legal/litigation/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-2026-12-31/",
+    "text": "ASN Bank has temporarily stopped new customers from opening accounts or buying insurance, both online and at branches. The Dutch National Cyber Security Centre warned that attackers were using AI to try to bypass checks on new account applications. ASN said the pause was a precaution and existing customers could still use all services."
   }
 ]
