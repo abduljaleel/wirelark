@@ -1186,5 +1186,203 @@
     "date": "2026-12-31",
     "source": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
     "text": "On 1 January 2027, California began a four-year ban on making or selling toys with AI companion chatbots for children under 16. The ban covers bots that can build a relationship over repeated conversations, not every toy that talks. Colorado now requires chatbot operators to tell users they are talking to AI. In Illinois and New York, developers of the most powerful AI models generally have 72 hours to report critical safety incidents. If an incident poses an imminent risk of death or serious injury, they must alert an appropriate authority within 24 hours."
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-china-ai-public-comment",
+    "place": "China",
+    "company": "National People's Congress",
+    "topic": "Policy",
+    "title": "China seeks comment on bill that would let officials shut down dangerous AI",
+    "text": "After a first reading in December, China has opened its draft AI law for public comment. The text would require providers to guard against systems escaping human control or manipulating people. In extreme cases, officials could order a system shut down or destroyed. The proposal still needs further review before it can become law.",
+    "source": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-jeffries-ai-pause",
+    "place": "United States",
+    "company": "US House of Representatives",
+    "topic": "Policy",
+    "title": "Hakeem Jeffries calls for a pause on advanced AI development",
+    "text": "Incoming House speaker Hakeem Jeffries told the Financial Times that developers should slow down and pause work on the most advanced AI models until public safety takes priority. House Democrats have already asked five technology chiefs to testify. The call for a pause does not impose a legal restriction on developers.",
+    "source": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-sydney-esds-b300",
+    "place": "Australia",
+    "company": "ESDS",
+    "topic": "Infrastructure",
+    "title": "ESDS starts using a Sydney cluster with 8,208 Nvidia GPUs",
+    "text": "Indian cloud company ESDS says its subsidiary has begun using a computing cluster that Sharon AI installed at Greensquare in Norwest, Sydney. Service started on 1 January after testing. Of the 8,208 Nvidia B300 processors at the site, 8,064 are for production and 144 are spares.",
+    "source": "https://nsearchives.nseindia.in/corporate/ESDS_01012027084657_ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-grok-5-beta-tests",
+    "place": "United States",
+    "company": "SpaceX",
+    "topic": "Models",
+    "title": "Grok 5 enters limited testing, one point behind GPT-6.3 Astra",
+    "text": "SpaceX is accepting applications for Grok 5 but has limited developer access to selected companies. On the Artificial Analysis Intelligence Index, Grok 5 scored 60, compared with 61 for GPT-6.3 Astra and 65 for Claude Opus 5.6. Raising Grok’s processing setting from high to maximum more than doubled the cost per test task without lifting its score.",
+    "source": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-a2a-customer-breach",
+    "place": "Italy",
+    "company": "A2A",
+    "topic": "Security",
+    "title": "Italy’s A2A confirms customer data breach after AI-assisted attack",
+    "text": "Italian utility A2A says an attack it detected on 24 December compromised personal data belonging to some energy customers. The company says the attackers used AI and reached servers supporting its website, customer portal and app. Most of the exposed details were identifiers or contact information. A2A is notifying affected customers individually.",
+    "source": "https://english.adnkronos.com/2027/01/01/a2a-data-of-some-energy-customers-compromised-in-a-recent-cyberattack/"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-state-technology-investments",
+    "place": "Global",
+    "company": "Global SWF",
+    "topic": "Investment",
+    "title": "Technology draws one in five dollars invested by state funds",
+    "text": "State investors put US$62.3 billion into technology in 2026, according to Global SWF’s annual report. That includes AI alongside other technologies. Across all sectors the funds invested US$308 billion in 993 transactions, with investment in developed Asia-Pacific markets up 42% from 2025.",
+    "source": "https://www.businesstimes.com.sg/companies-markets/sovereign-funds-cut-us-investments-asia-and-ai-attract-more-capital"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-adani-ai-services",
+    "place": "India",
+    "company": "Adani Group",
+    "topic": "Business",
+    "title": "Adani plans to sell access to computing power and AI models",
+    "text": "Gautam Adani says the group intends to rent out computing power and offer access to AI models as well as build data centres. The services would build on its existing commitment to develop five gigawatts of data centre capacity in India by 2035. The group is working with Google in Visakhapatnam and with Jabil on hardware.",
+    "source": "https://www.financialexpress.com/business/news/adani-looks-beyond-data-centres-plans-ai-services-push/4424011/"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-plaud-file-access",
+    "place": "Singapore",
+    "company": "Plaud",
+    "topic": "Security",
+    "title": "Plaud notifies customers after unauthorised access to files",
+    "text": "AI note-taking company Plaud says it cut off unauthorised access to part of its cloud storage. A review found that the incident affected some customers’ files, and Plaud began notifying them on 31 December. The company told The Straits Times it had found no evidence of misuse and did not give a customer count.",
+    "source": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-hausa-ai-evaluations",
+    "place": "Nigeria",
+    "company": "Bayero University Kano",
+    "topic": "Research",
+    "title": "Researchers in Kano will test how well AI understands Hausa",
+    "text": "Bayero University Kano and Imperial College London will test how AI systems interpret Hausa expressions, customs and social cues that can disappear in direct translation. The work forms part of CultureSEEDS, a research programme across Africa, Asia-Pacific and Latin America. Google.org is funding the programme with a US$1 million contribution.",
+    "source": "https://www.premiumtimesng.com/news/top-news/936244-buk-joins-10-global-institutions-in-1m-ai-research-initiative.html"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-uae-data-centre-licensing",
+    "place": "United Arab Emirates",
+    "company": "National Communications Authority",
+    "topic": "Policy",
+    "title": "UAE telecoms regulator takes on data centre licensing",
+    "text": "The UAE’s newly renamed National Communications Authority now oversees data centres as well as telecommunications. Its responsibilities include classifying and licensing facilities and setting standards for security and continuity of service. The government identified data centres as a foundation for AI applications.",
+    "source": "https://www.wam.ae/en/article/18nkk5h-national-communications-authority-launches-new"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-yongin-water-supply",
+    "place": "South Korea",
+    "company": "SK hynix",
+    "topic": "Chips",
+    "title": "Water starts flowing to SK hynix’s first two Yongin chip plants",
+    "text": "Yongin put a 36.8-kilometre pipeline into full operation on 1 January to serve two semiconductor plants that SK hynix is building. The system can deliver up to 265,000 tonnes of industrial water a day from the Namhan River. Chip factories use that supply to make the ultrapure water needed in manufacturing.",
+    "source": "https://en.sedaily.com/society/2027/01/01/namhan-river-water-flows-to-sk-hynix-yongin-fab-as-first"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-softbank-ai-infrastructure",
+    "place": "Japan",
+    "company": "SoftBank",
+    "topic": "Robotics",
+    "title": "SoftBank outlines its role in Japan’s robotics AI project",
+    "text": "SoftBank chief executive Junichi Miyakawa says work has begun on a Japanese AI model that will combine several types of input to guide robots. SoftBank holds a stake in the company developing it. Miyakawa said the telecoms operator plans to build and run its own AI infrastructure in 2027.",
+    "source": "https://www.softbank.jp/en/corp/news/press/sbkk/2027/20270101_01/"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-rabobank-savings-restrictions",
+    "place": "Netherlands",
+    "company": "Rabobank",
+    "topic": "Security",
+    "title": "Rabobank restricts savings accounts as NIBC takes its site offline",
+    "text": "Following restrictions at ASN Bank, Rabobank has temporarily stopped customers opening, changing or closing savings accounts. Deposits and withdrawals still work. NIBC has taken its website offline. Dutch authorities say AI appears to play a role in the wider wave of incidents, but they have not identified a common cause.",
+    "source": "https://www.dutchnews.nl/2027/01/rabobank-halts-new-savings-accounts-as-nibc-takes-site-offline/"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-england-data-centre-safeguards",
+    "place": "UK",
+    "company": "UK Parliament",
+    "topic": "Infrastructure",
+    "title": "UK inquiry chair calls for safeguards before large data centres go ahead",
+    "text": "Toby Perkins, who chairs a parliamentary committee examining large data centres in England, urged ministers to protect existing businesses and environmental targets as AI demand grows. Developers have put forward plans for nearly 80 gigawatts of capacity in Britain. Those proposals far exceed what is likely to be built.",
+    "source": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-malaysia-cybercrimes-act",
+    "place": "Malaysia",
+    "company": "Royal Malaysia Police",
+    "topic": "Law",
+    "title": "Malaysia’s new cybercrime law takes effect",
+    "text": "Malaysia’s Cybercrimes Act 2026 replaced its 1997 computer crime law on 1 January. Police chief Mohd Khalid Ismail said the new law broadens the offences investigators can pursue and strengthens their powers to tackle AI misuse, identity theft and digital fraud.",
+    "source": "https://www.malaymail.com/news/malaysia/2027/01/01/new-cybercrimes-act-kicks-in-igp-says-police-better-equipped-against-ai-fraud-and-digital-threats/249158"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-thailand-impersonation-warning",
+    "place": "Thailand",
+    "company": "Anti-Fake News Center Thailand",
+    "topic": "Safety",
+    "title": "Thailand warns of cloned voices and targeted false messages",
+    "text": "Thailand’s Anti-Fake News Center flagged two uses of AI to watch in 2027: impersonating relatives or officials and tailoring false claims to different audiences. Across all types of suspected disinformation, the centre screened nearly 45 million online messages in the first 11 months of 2026 and referred 8,494 items for joint investigation.",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/thailand-screens-44-million-messages-for-fake-news-in-2026-warns-of-2027-ai-threats"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-anhui-ai-gala",
+    "place": "China",
+    "company": "iQIYI",
+    "topic": "Media",
+    "title": "Anhui TV’s virtual hosts and audience draw a real debate",
+    "text": "A hashtag about Anhui TV’s New Year’s Eve show drew nearly 28 million views on Weibo by 1 January, according to Global Times. The broadcaster aired an iQIYI production with AI-generated presenters, performers and even spectators. The programme disclosed the use of AI at the start, and viewers were divided over whether it captured the warmth of a live show.",
+    "source": "https://www.globaltimes.cn/page/202701/1377278.shtml"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2026-12-31",
+    "id": "2026-12-31-antel-ciena-data-centres",
+    "place": "Uruguay",
+    "company": "Antel",
+    "topic": "Infrastructure",
+    "title": "Uruguay’s Antel expands links between 14 data centres for AI and cloud traffic",
+    "text": "Antel says it has expanded a network linking Uruguay, Argentina, Brazil and the United States to carry more traffic for AI and cloud services. The operator uses Ciena equipment and software to add capacity and reroute traffic during outages. Its land and subsea connections now link 14 data centres and more than 20 network access points.",
+    "source": "https://www.bnamericas.com/en/news/antel-selects-ciena-to-boost-regional-and-international-network-connectivity"
   }
 ]
