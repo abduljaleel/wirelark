@@ -1175,5 +1175,16 @@
     "date": "2027-01-01",
     "source": "https://www.straitstimes.com/world/united-states/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
     "text": "Anthropic is reviewing what information it collects from Claude users and says it will stop collecting data it does not need. Engineering chief Rahul Patil apologised for taking too long to tell users about two privacy incidents in one week. He said the company is also reviewing every vendor relationship and will publish its findings and privacy principles."
+  },
+  {
+    "id": "2026-12-31-us-state-ai-laws",
+    "edition": "2027-01-01",
+    "title": "California bans toys with AI companions as new US state laws take effect",
+    "topic": "Policy",
+    "company": "California Legislature",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+    "text": "On 1 January 2027, California began a four-year ban on making or selling toys with AI companion chatbots for children under 16. The ban covers bots that can build a relationship over repeated conversations, not every toy that talks. Colorado now requires chatbot operators to tell users they are talking to AI. In Illinois and New York, developers of the most powerful AI models generally have 72 hours to report critical safety incidents. If an incident poses an imminent risk of death or serious injury, they must alert an appropriate authority within 24 hours."
   }
 ]
