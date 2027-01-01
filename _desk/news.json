@@ -1153,5 +1153,16 @@
     "date": "2026-12-31",
     "source": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
     "text": "US intelligence chief Jay Clayton told Semafor that the companies met the 31 December deadline to hire independent firms to check whether their AI safeguards work. The companies also set up internal review teams and independent board committees under the voluntary White House accord. Semafor did not name the auditors or report any audit findings."
+  },
+  {
+    "id": "2027-01-01-south-korea-chip-exports",
+    "edition": "2027-01-01",
+    "title": "South Korean chip exports more than triple to US$534.2 billion in 2026",
+    "topic": "Chips",
+    "company": "South Korean Government",
+    "place": "South Korea",
+    "date": "2027-01-01",
+    "source": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom",
+    "text": "Chips accounted for nearly three quarters of the increase in South Korea’s export earnings in 2026. Spending on AI infrastructure drove up memory prices, helping lift the value of semiconductor exports by 208% from 2025. In December alone, chip exports reached a record US$74.45 billion, more than half of the country’s US$141.3 billion in exports that month."
   }
 ]
