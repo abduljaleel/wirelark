@@ -1164,5 +1164,16 @@
     "date": "2027-01-01",
     "source": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom",
     "text": "Chips accounted for nearly three quarters of the increase in South Korea’s export earnings in 2026. Spending on AI infrastructure drove up memory prices, helping lift the value of semiconductor exports by 208% from 2025. In December alone, chip exports reached a record US$74.45 billion, more than half of the country’s US$141.3 billion in exports that month."
+  },
+  {
+    "id": "2027-01-01-anthropic-privacy-audit",
+    "edition": "2027-01-01",
+    "title": "Anthropic audits its data collection and vendors after two privacy incidents",
+    "topic": "Security",
+    "company": "Anthropic",
+    "place": "United States",
+    "date": "2027-01-01",
+    "source": "https://www.straitstimes.com/world/united-states/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+    "text": "Anthropic is reviewing what information it collects from Claude users and says it will stop collecting data it does not need. Engineering chief Rahul Patil apologised for taking too long to tell users about two privacy incidents in one week. He said the company is also reviewing every vendor relationship and will publish its findings and privacy principles."
   }
 ]
