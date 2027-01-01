@@ -1142,5 +1142,16 @@
     "date": "2026-12-31",
     "source": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
     "text": "Agnes 3.1 Pro is available to download with its model weights and software for processing visual inputs. It produces text, can call external tools and lets users vary how much effort it spends reasoning. The developer lists a context limit of one million tokens."
+  },
+  {
+    "id": "2026-12-31-us-ai-safety-auditors",
+    "edition": "2027-01-01",
+    "title": "OpenAI, Anthropic and Meta hire AI safety auditors, US official says",
+    "topic": "Policy",
+    "company": "White House",
+    "place": "United States",
+    "date": "2026-12-31",
+    "source": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+    "text": "US intelligence chief Jay Clayton told Semafor that the companies met the 31 December deadline to hire independent firms to check whether their AI safeguards work. The companies also set up internal review teams and independent board committees under the voluntary White House accord. Semafor did not name the auditors or report any audit findings."
   }
 ]
