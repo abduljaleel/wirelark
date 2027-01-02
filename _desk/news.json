@@ -1384,5 +1384,16 @@
     "title": "Uruguay’s Antel expands links between 14 data centres for AI and cloud traffic",
     "text": "Antel says it has expanded a network linking Uruguay, Argentina, Brazil and the United States to carry more traffic for AI and cloud services. The operator uses Ciena equipment and software to add capacity and reroute traffic during outages. Its land and subsea connections now link 14 data centres and more than 20 network access points.",
     "source": "https://www.bnamericas.com/en/news/antel-selects-ciena-to-boost-regional-and-international-network-connectivity"
+  },
+  {
+    "edition": "2027-01-02",
+    "date": "2027-01-01",
+    "id": "2027-01-01-grok-rival-models",
+    "place": "United States",
+    "company": "SpaceX",
+    "topic": "Policy",
+    "title": "SpaceX plans to let developers use Grok to build rival AI models",
+    "text": "Under the proposed rules, developers could use the Grok app, Grok Build or the API to help design models and products that compete with Grok. SpaceX has not said when the change will take effect. It would still forbid extracting Grok or training another model to imitate its answers. The ban on building rival products would remain for Grok Bot and for third-party models in Grok Build.",
+    "source": "https://insight.tmcnet.com/insight/proposed-grok-rules-would-let-customers-build-rival-ai-models-7de80f"
   }
 ]
